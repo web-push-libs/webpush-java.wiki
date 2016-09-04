@@ -18,5 +18,7 @@ project so that this can be addressed.
 ## Notes
 
 **Firefox push URL:** This is the URL used by my Firefox Developer edition in my (Espen's) tests, but most articles online say that the URL should be using `/push/`, not `/wpush/`. I guess these can change at a moment's notice.
+
 **Firefox push URL:** It seems Firefox uses `v1` for non-VAPID, and `v2` for VAPID endpoints.
+
 **Opera and Vivaldi:** In my (Espen's) tests, Opera and Vivaldi both seem to use **the same endpoint URLs** as Google Chrome. So they got some brotherly sharing going on there.
