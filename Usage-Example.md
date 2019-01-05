@@ -229,7 +229,7 @@ object.
 
 ```java
 class Subscription {
-    ... // Getters and setters for e.g. endpoint
+    // Getters and setters for e.g. endpoint
 
     public void setAuth(String auth) {
         this.auth = auth;
@@ -271,6 +271,14 @@ class Subscription {
         ECPublicKeySpec pubSpec = new ECPublicKeySpec(point, ecSpec);
 
         return kf.generatePublic(pubSpec);
+    }
+
+    public void setEndpoint(String endpoint) {
+        this.endpoint = endpoint;
+    }
+
+    public String getEndpoint() {
+	return endpoint;
     }
 }
 ```
