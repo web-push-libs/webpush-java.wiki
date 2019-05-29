@@ -202,7 +202,7 @@ your server:
 
  - endpoint: The browser provider's push server endpoint.
  - key: The Base64 encoded public key of the browser's push subscription used to encrypt messages.
- - auth: A Base63 encoded authentication secret that used in authentication of messages.
+ - auth: A Base64 encoded authentication secret that used in authentication of messages.
 
 ### Webpack
 
