@@ -1,6 +1,6 @@
 # How Push API works
 
-In order to use push notifications, it is first neccesary to understand how
+In order to use push notifications, it is first necessary to understand how
 these work. The diagram below explains the interaction between the user's
 browser, our server, and the browser manufacturer's push server.
 
@@ -301,7 +301,7 @@ can use it later when we need to send push notifications.
 
 ## Serverside - Send push messages
 
-Now that we need to send push notifications, we cah finally use this library!
+Now that we need to send push notifications, we can finally use this library!
 Woho! First, we need to decide if we want to send a Google Cloud Messaging (GCM)
 message, or a Push API message. How this is done is up to you.
 
