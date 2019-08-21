@@ -207,7 +207,7 @@ your server:
 ### Webpack
 
 If you are using webpack, you will probably want to do things a bit differently.
-Since you are going to be building a single bundle fine, it is not practical to
+Since you are going to be building a single bundle file, it is not practical to
 always have a `sw.js` file accessible. You can use [serviceworker-loader](https://github.com/markdalgleish/serviceworker-loader)
 to simply `require` the file as you would with any other file.
 
