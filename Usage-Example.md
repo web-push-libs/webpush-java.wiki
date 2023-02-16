@@ -38,7 +38,7 @@ browser, our server, and the browser manufacturer's push server.
 This needs to happen in three stages. First, we need to set up a
 [serviceworker](https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API)
 in the user agent (browser), register it for push notifications, and send the
-nececcary information to our server. This needs to be done in a service worker,
+necessary information to our server. This needs to be done in a service worker,
 because service workers run in the background, even when the website is closed
 by the user. This enables push notifications to be delivered, even when the user
 has left the page (which is what we want, in most cases).
