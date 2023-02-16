@@ -103,7 +103,7 @@ function initialiseState() {
         return;
     }
 
-    // Check is push API is supported
+    // Check if push API is supported
     if (!('PushManager' in window)) {
         console.warn('Push messaging isn\'t supported.');
         return;
