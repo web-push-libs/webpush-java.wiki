@@ -62,7 +62,7 @@ browsers will not be experiencing any broken features.
 
 Note that we here assume you have set up a `sw.js` file with some handling of
 the push messages you will receive. For an example on how to do so, see
-[this page](https://github.com/gauntface/simple-push-demo/blob/master/src/service-worker.js).
+[this page](https://github.com/gauntface/simple-push-demo/blob/main/frontend/service-worker.js).
 
 ```javascript
 
